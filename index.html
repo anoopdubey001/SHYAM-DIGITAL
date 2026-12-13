@@ -1,1 +1,343 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Shyam Digital, Kanpur — business websites and Google Business Profile setup."><title>SHYAM DIGITAL | Website & Google Business Profile</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="#home">SD / SHYAM DIGITAL</a><nav><a href="#services">Services</a><a href="#work">Portfolio</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav></header><main><section id="home" class="hero"><div><span class="eyebrow">DIGITAL SOLUTIONS • KANPUR</span><h1>Take your business <em>online.</em></h1><p>Professional websites and Google Business Profile setup for local businesses. Make it easier for customers to discover and contact you.</p><a class="btn" href="#contact">Get a free consultation →</a></div><img class="logo" src="logo.png" alt="Shyam Digital logo"></section><section id="services"><span class="eyebrow">WHAT WE DO</span><h2>Digital services for your business</h2><div class="grid"><article><b>01 / WEB</b><h3>Website development</h3><p>Responsive business websites, service pages, WhatsApp enquiries and contact information.</p></article><article><b>02 / LOCAL</b><h3>Google Business Profile</h3><p>Eligible business profile setup, business details, photos and verification guidance. Approval is subject to Google.</p></article><article><b>03 / BRAND</b><h3>Online presence</h3><p>Consistent business information, clear calls to action and practical digital guidance.</p></article></div></section><section id="work"><span class="eyebrow">PORTFOLIO</span><h2>Our work</h2><article><b>EXISTING PROJECT</b><h3>Shyam Transport</h3><p>Transport business website with service information and customer enquiry options.</p><a href="https://anoopdubey001.github.io/SHYAM-TRANSPORT/" target="_blank" rel="noopener">View project ↗</a></article></section><section id="pricing"><span class="eyebrow">INTRODUCTORY PACKAGES</span><h2>Simple pricing</h2><div class="grid"><article><h3>Basic website</h3><strong>₹1,999</strong><p>Starting price • Single-page business website</p><a href="#contact" data-service="Basic website">Enquire →</a></article><article><h3>Google profile setup</h3><strong>₹999</strong><p>Starting price • Setup assistance; Google listing itself is free.</p><a href="#contact" data-service="Google Business Profile">Enquire →</a></article><article><h3>Business combo</h3><strong>₹4,499</strong><p>Starting price • Website and profile setup assistance</p><a href="#contact" data-service="Business combo">Enquire →</a></article></div><p>Final quote depends on scope. Domain, paid hosting and maintenance are separate. No guaranteed Google ranking.</p></section><section id="contact"><span class="eyebrow">LET'S TALK</span><h2>Start your digital journey</h2><div class="grid contact"><article><h3>Anoop Dubey</h3><p>Kanpur, Uttar Pradesh, India</p><p><a href="tel:+919119980947">+91 9119980947</a></p><p><a href="mailto:shyampandit45120@gmail.com">shyampandit45120@gmail.com</a></p></article><form id="enquiry"><label>Your name<input name="name" required maxlength="100"></label><label>Business name<input name="business" required maxlength="150"></label><label>Service<select name="service"><option>Basic website</option><option>Professional website</option><option>Google Business Profile</option><option>Business combo</option></select></label><label>Requirements<textarea name="details" rows="3" maxlength="1000"></textarea></label><button class="btn">Continue to WhatsApp</button><small>Opens WhatsApp with your enquiry. You choose whether to send it.</small></form></div></section></main><footer>© SHYAM DIGITAL • Kanpur • Independent digital services</footer><a class="floating" href="https://wa.me/919119980947" aria-label="Chat on WhatsApp">WhatsApp ↗</a><script src="script.js"></script></body></html>
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Shyam Digital, Kanpur — affordable business websites and Google Business Profile setup.">
+<title>SHYAM DIGITAL | Website & Google Business Profile</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+#pricing .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+#pricing .price-card {
+    background: linear-gradient(145deg, #07111f, #10243b);
+    border: 1px solid #164e80;
+    border-radius: 18px;
+    padding: 28px;
+    color: #ffffff;
+    transition: transform .3s, box-shadow .3s;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#pricing .price-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 25px #008cff40;
+    border-color: #00bfff;
+}
+
+#pricing .price-card h3 {
+    color: #ffffff;
+    margin: 0;
+}
+
+#pricing .price-card strong {
+    font-size: 36px;
+    color: #38bdf8;
+    font-weight: 800;
+}
+
+#pricing .price-card p {
+    color: #cbd5e1;
+}
+
+#pricing .price-card small {
+    color: #94a3b8;
+}
+
+#pricing .price-card a {
+    display: block;
+    margin-top: auto;
+    padding: 12px;
+    background: linear-gradient(90deg, #0066ff, #00bfff);
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: 700;
+}
+
+#pricing .price-card a:hover {
+    filter: brightness(1.15);
+}
+
+#pricing .price-note {
+    margin-top: 24px;
+    padding: 18px;
+    border-left: 3px solid #38bdf8;
+    background: #0b192b;
+    color: #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+@media(max-width: 900px) {
+    #pricing .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 600px) {
+    #pricing .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a class="brand" href="#home">SD / SHYAM DIGITAL</a>
+    <nav>
+        <a href="#services">Services</a>
+        <a href="#work">Portfolio</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+<section id="home" class="hero">
+    <div>
+        <span class="eyebrow">DIGITAL SOLUTIONS • KANPUR</span>
+        <h1>Take your business <em>online.</em></h1>
+        <p>Professional websites and Google Business Profile setup for local businesses. Make it easier for customers to discover and contact you.</p>
+        <a class="btn" href="#contact">Get a free consultation →</a>
+    </div>
+    <img class="logo" src="logo.png" alt="Shyam Digital logo">
+</section>
+
+<section id="services">
+    <span class="eyebrow">WHAT WE DO</span>
+    <h2>Digital services for your business</h2>
+
+    <div class="grid">
+
+        <article>
+            <b>01 / WEB</b>
+            <h3>Website development</h3>
+            <p>Responsive business websites, service pages, WhatsApp enquiries and contact information.</p>
+        </article>
+
+        <article>
+            <b>02 / LOCAL</b>
+            <h3>Google Business Profile</h3>
+            <p>Eligible business profile setup, business details, photos and verification guidance. Approval is subject to Google.</p>
+        </article>
+
+        <article>
+            <b>03 / BRAND</b>
+            <h3>Online presence</h3>
+            <p>Consistent business information, clear calls to action and practical digital guidance.</p>
+        </article>
+
+    </div>
+</section>
+
+<section id="work">
+    <span class="eyebrow">PORTFOLIO</span>
+    <h2>Our work</h2>
+
+    <article>
+        <b>EXISTING PROJECT</b>
+        <h3>Shyam Transport</h3>
+        <p>Transport business website with service information and customer enquiry options.</p>
+
+        <a href="https://anoopdubey001.github.io/SHYAM-TRANSPORT/" target="_blank" rel="noopener">
+            View project ↗
+        </a>
+    </article>
+</section>
+
+<section id="pricing">
+
+    <span class="eyebrow">AFFORDABLE DIGITAL SOLUTIONS</span>
+    <h2>Our Pricing Plans</h2>
+    <p>Professional digital services at affordable starting prices.</p>
+
+    <div class="grid">
+
+        <article class="price-card">
+            <b>01 / GOOGLE BUSINESS</b>
+            <h3>Google Business Profile Setup</h3>
+            <small>Starting from</small>
+            <strong>₹499</strong>
+            <p>Business profile setup, business information and verification guidance for eligible businesses.</p>
+
+            <a href="https://wa.me/919119980947?text=Hello%20SHYAM%20DIGITAL%2C%20I%20am%20interested%20in%20Google%20Business%20Profile%20Setup."
+            target="_blank" rel="noopener">
+                WhatsApp Enquiry →
+            </a>
+        </article>
+
+        <article class="price-card">
+            <b>02 / BASIC WEBSITE</b>
+            <h3>Single Page Website</h3>
+            <small>Starting from</small>
+            <strong>₹999</strong>
+            <p>Single-page business website with mobile-friendly design and contact information.</p>
+
+            <a href="https://wa.me/919119980947?text=Hello%20SHYAM%20DIGITAL%2C%20I%20am%20interested%20in%20Single%20Page%20Website."
+            target="_blank" rel="noopener">
+                WhatsApp Enquiry →
+            </a>
+        </article>
+
+        <article class="price-card">
+            <b>03 / BUSINESS WEBSITE</b>
+            <h3>5 Page Business Website</h3>
+            <small>Starting from</small>
+            <strong>₹2,499</strong>
+            <p>Professional five-page website with business details, services and enquiry options.</p>
+
+            <a href="https://wa.me/919119980947?text=Hello%20SHYAM%20DIGITAL%2C%20I%20am%20interested%20in%205%20Page%20Business%20Website."
+            target="_blank" rel="noopener">
+                WhatsApp Enquiry →
+            </a>
+        </article>
+
+        <article class="price-card">
+            <b>04 / PREMIUM WEBSITE</b>
+            <h3>Premium Business Website</h3>
+            <small>Starting from</small>
+            <strong>₹4,999</strong>
+            <p>Premium design, responsive layouts, animations and customised business features as agreed.</p>
+
+            <a href="https://wa.me/919119980947?text=Hello%20SHYAM%20DIGITAL%2C%20I%20am%20interested%20in%20Premium%20Business%20Website."
+            target="_blank" rel="noopener">
+                WhatsApp Enquiry →
+            </a>
+        </article>
+
+        <article class="price-card">
+            <b>05 / BUSINESS COMBO</b>
+            <h3>Website + Google Business Profile</h3>
+            <small>Starting from</small>
+            <strong>₹2,999</strong>
+            <p>Business website and Google Business Profile setup assistance in one package.</p>
+
+            <a href="https://wa.me/919119980947?text=Hello%20SHYAM%20DIGITAL%2C%20I%20am%20interested%20in%20Website%20and%20Google%20Business%20Profile%20Combo."
+            target="_blank" rel="noopener">
+                WhatsApp Enquiry →
+            </a>
+        </article>
+
+        <article class="price-card">
+            <b>06 / MONTHLY SUPPORT</b>
+            <h3>Website Maintenance</h3>
+            <small>Starting from</small>
+            <strong>₹499</strong>
+            <small>Per Month</small>
+            <p>Website updates, content changes and ongoing support according to the agreed plan.</p>
+
+            <a href="https://wa.me/919119980947?text=Hello%20SHYAM%20DIGITAL%2C%20I%20am%20interested%20in%20Website%20Maintenance."
+            target="_blank" rel="noopener">
+                WhatsApp Enquiry →
+            </a>
+        </article>
+
+    </div>
+
+    <div class="price-note">
+        <b>Important Note:</b>
+        <p>
+            All prices are starting prices. Final pricing depends on project requirements.
+            Domain and paid hosting charges are extra.
+            Maintenance is separate unless included in the agreed package.
+            Google Business Profile itself is free; our charges are for setup assistance.
+            Google approval and ranking are not guaranteed.
+        </p>
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <span class="eyebrow">LET'S TALK</span>
+    <h2>Start your digital journey</h2>
+
+    <div class="grid contact">
+
+        <article>
+            <h3>SHYAM JI</h3>
+            <p>SHYAM DIGITAL</p>
+            <p>Kanpur, Uttar Pradesh, India</p>
+            <p>All India Online Services</p>
+
+            <p>
+                <a href="tel:+919119980947">
+                    +91 9119980947
+                </a>
+            </p>
+
+            <p>
+                <a href="mailto:shyampandit45120@gmail.com">
+                    shyampandit45120@gmail.com
+                </a>
+            </p>
+        </article>
+
+        <form id="enquiry">
+
+            <label>Your name
+                <input name="name" required maxlength="100">
+            </label>
+
+            <label>Business name
+                <input name="business" required maxlength="150">
+            </label>
+
+            <label>Service
+                <select name="service">
+                    <option>Google Business Profile Setup - ₹499</option>
+                    <option>Single Page Website - ₹999</option>
+                    <option>5 Page Business Website - ₹2,499</option>
+                    <option>Premium Business Website - ₹4,999</option>
+                    <option>Website + Google Business Profile - ₹2,999</option>
+                    <option>Website Maintenance - ₹499/Month</option>
+                </select>
+            </label>
+
+            <label>Requirements
+                <textarea name="details" rows="3" maxlength="1000"></textarea>
+            </label>
+
+            <button class="btn" type="submit">
+                Continue to WhatsApp
+            </button>
+
+            <small>
+                Opens WhatsApp with your enquiry. You choose whether to send it.
+            </small>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    © SHYAM DIGITAL • Kanpur • Independent digital services
+</footer>
+
+<a class="floating"
+href="https://wa.me/919119980947"
+aria-label="Chat on WhatsApp">
+    WhatsApp ↗
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
